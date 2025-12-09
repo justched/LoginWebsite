@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="row justify-content-center">
+  <div class="col-md-6">
+    <div class="card p-4">
+      <h2>Login</h2>
+      <form method="POST">
+        <div class="mb-3"><label class="form-label">Email</label><input class="form-control" name="email" required></div>
+        <div class="mb-3"><label class="form-label">Password</label><input type="password" class="form-control" name="password" required></div>
+        <button class="btn btn-primary" type="submit">Login</button>
+        <a class="btn btn-link" href="{{ url_for('forgot') }}">Forgot password?</a>
+      </form>
+    </div>
+  </div>
+</div>
+{% endblock %}

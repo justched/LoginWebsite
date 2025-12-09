@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="row justify-content-center">
+  <div class="col-md-8">
+    <div class="card p-4">
+      <h1 class="card-title">Welcome to the Login Site</h1>
+      <p class="lead">A simple project with registration, login, password reset via email (MailHog), Postgres, and Docker Compose.</p>
+      <p><a class="btn btn-primary" href="{{ url_for('register') }}">Register</a>
+         <a class="btn btn-secondary" href="{{ url_for('login') }}">Login</a></p>
+      <p>To see password reset emails, open MailHog at <strong>http://localhost:8025</strong> after starting the stack.</p>
+    </div>
+  </div>
+</div>
+{% endblock %}

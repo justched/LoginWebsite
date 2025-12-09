@@ -1,0 +1,6 @@
+Flask>=2.2
+Flask-SQLAlchemy
+Flask-Mail
+Flask-Login
+itsdangerous
+psycopg2-binary
